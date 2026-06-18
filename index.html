@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serenity Spa & Estética</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Serenity Spa</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="inicio" class="hero">
+        <div class="container text-center">
+            <h1>Seu Momento de Bem-Estar Começa Aqui</h1>
+            <p class="lead my-4">
+                Tratamentos estéticos, massagens relaxantes e experiências exclusivas para cuidar da sua beleza.
+            </p>
+
+            <a href="#contato" class="btn btn-custom btn-lg">
+                Agendar Avaliação
+            </a>
+        </div>
+    </section>
+
+    <!-- Diferenciais -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <h2 class="section-title">Nossos Diferenciais</h2>
+
+            <div class="row g-4">
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="icon-box">
+                        <i class="bi bi-person-heart"></i>
+                        <h5>Atendimento Personalizado</h5>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="icon-box">
+                        <i class="bi bi-award"></i>
+                        <h5>Profissionais Qualificados</h5>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="icon-box">
+                        <i class="bi bi-heart-pulse"></i>
+                        <h5>Tecnologia Moderna</h5>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-3">
+                    <div class="icon-box">
+                        <i class="bi bi-flower1"></i>
+                        <h5>Ambiente Relaxante</h5>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="py-5">
+        <div class="container">
+            <h2 class="section-title">Nossos Serviços</h2>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1" class="card-img-top">
+                        <div class="card-body">
+                            <h5>Massagem Relaxante</h5>
+                            <p>Alívio do estresse e renovação das energias.</p>
+
+                            <button class="btn btn-success" data-bs-toggle="modal"
+                                data-bs-target="#servicoModal">
+                                Saber Mais
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f" class="card-img-top">
+                        <div class="card-body">
+                            <h5>Limpeza de Pele</h5>
+                            <p>Tratamento profundo para uma pele saudável.</p>
+
+                            <button class="btn btn-success" data-bs-toggle="modal"
+                                data-bs-target="#servicoModal">
+                                Saber Mais
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a" class="card-img-top">
+                        <div class="card-body">
+                            <h5>Tratamento Corporal</h5>
+                            <p>Protocolos modernos para modelagem corporal.</p>
+
+                            <button class="btn btn-success" data-bs-toggle="modal"
+                                data-bs-target="#servicoModal">
+                                Saber Mais
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="py-5 bg-light">
+        <div class="container">
+
+            <h2 class="section-title">Contato</h2>
+
+            <form class="needs-validation" novalidate>
+
+                <input type="text" class="form-control mb-3" placeholder="Nome" required>
+
+                <input type="email" class="form-control mb-3" placeholder="E-mail" required>
+
+                <input type="tel" class="form-control mb-3" placeholder="Telefone" required>
+
+                <select class="form-select mb-3" required>
+                    <option value="">Selecione um serviço</option>
+                    <option>Massagem Relaxante</option>
+                    <option>Limpeza de Pele</option>
+                    <option>Tratamento Corporal</option>
+                </select>
+
+                <textarea class="form-control mb-3" rows="5" placeholder="Mensagem"></textarea>
+
+                <button class="btn btn-custom">
+                    Enviar
+                </button>
+
+            </form>
+
+        </div>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal fade" id="servicoModal">
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Detalhes do Serviço</h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    Conheça nossos tratamentos exclusivos para estética e bem-estar.
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container text-center">
+
+            <div class="social mb-3">
+                <a href="#"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-facebook"></i></a>
+                <a href="#"><i class="bi bi-whatsapp"></i></a>
+            </div>
+
+            <p>© 2026 Essenza Spa & Estética</p>
+
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
